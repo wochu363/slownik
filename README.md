@@ -1,0 +1,2 @@
+# slownik
+English-Polish dictionary
